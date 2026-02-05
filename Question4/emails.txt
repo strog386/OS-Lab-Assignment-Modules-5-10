@@ -1,0 +1,8 @@
+john.doe@gmail.com
+alice123@work.com
+john.doe@gmail.com
+invalid-email@com
+user@domain.co.uk
+missing_at_symbol.com
+coolguy@website.com
+12345@test.com
